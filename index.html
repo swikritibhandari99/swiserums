@@ -1,1 +1,2744 @@
-<h1> helloo bba 3 from dmp </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SWICOSMETICS - Your destination for skincare, beauty serums and glowing skin.">
+<title>SWICOSMETICS | Premium Skincare & Beauty</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+/* =========================================
+   01. GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --pink: #e8b7c4;
+    --light-pink: #fff0f3;
+    --dark-pink: #b66b83;
+    --rose: #d99aab;
+    --cream: #fffaf7;
+    --white: #ffffff;
+    --black: #30252a;
+    --gray: #777077;
+    --border: #f0dce2;
+    --green: #879b81;
+    --shadow: 0 8px 30px rgba(100, 50, 70, .08);
+    --heading: 'Playfair Display', serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body);
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading);
+    font-size: 39px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+    letter-spacing: .5px;
+}
+
+.pink-text {
+    color: var(--dark-pink);
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 27px;
+    background: var(--dark-pink);
+    color: white;
+    border: 1px solid var(--dark-pink);
+    transition: .3s;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--dark-pink);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark-pink);
+}
+
+.btn-outline:hover {
+    background: var(--dark-pink);
+    color: white;
+}
+
+/* =========================================
+   02. ANNOUNCEMENT BAR
+========================================= */
+
+.announcement {
+    background: #b66b83;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   03. HEADER
+========================================= */
+
+header {
+    background: rgba(255, 250, 247, .97);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: var(--heading);
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+.logo span {
+    display: block;
+    font-family: var(--body);
+    font-size: 9px;
+    text-align: center;
+    letter-spacing: 5px;
+    color: var(--black);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-icons i {
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nav-icons i:hover {
+    color: var(--dark-pink);
+}
+
+.cart-count {
+    background: var(--dark-pink);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 10px;
+    position: relative;
+    top: -10px;
+    left: -7px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* =========================================
+   04. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg,
+    rgba(255,240,243,.96),
+    rgba(255,240,243,.55)),
+    url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.hero-subtitle {
+    color: var(--dark-pink);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 2;
+    color: #675b60;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+   05. FEATURES
+========================================= */
+
+.features {
+    background: white;
+    padding: 28px 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.feature-item i {
+    font-size: 23px;
+    color: var(--dark-pink);
+}
+
+.feature-item h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.feature-item p {
+    color: var(--gray);
+    font-size: 10px;
+}
+
+/* =========================================
+   06. CATEGORIES
+========================================= */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    height: 290px;
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 35px 15px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,.65));
+}
+
+.category-overlay h3 {
+    font-family: var(--heading);
+    font-size: 24px;
+}
+
+/* =========================================
+   07. PRODUCT SECTION
+========================================= */
+
+.product-section {
+    background: #fff6f7;
+}
+
+.product-tools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 13px 40px 13px 15px;
+    border: 1px solid var(--border);
+    outline: none;
+    background: white;
+    width: 260px;
+}
+
+.search-box i {
+    position: absolute;
+    right: 14px;
+    top: 15px;
+    color: var(--dark-pink);
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    border: 1px solid var(--border);
+    padding: 10px 17px;
+    background: white;
+    color: var(--black);
+    font-size: 11px;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--dark-pink);
+    color: white;
+    border-color: var(--dark-pink);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    position: relative;
+    transition: .3s;
+    border: 1px solid #f6e9ed;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    background: #f8e9ed;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--dark-pink);
+    color: white;
+    padding: 6px 10px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-category {
+    font-size: 10px;
+    color: var(--dark-pink);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    font-family: var(--heading);
+    font-size: 19px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.product-description {
+    font-size: 11px;
+    color: var(--gray);
+    line-height: 1.7;
+    min-height: 38px;
+}
+
+.product-price {
+    margin-top: 12px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-pink);
+}
+
+.product-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.add-cart {
+    flex: 1;
+    background: var(--dark-pink);
+    color: white;
+    border: none;
+    padding: 12px 5px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.view-product {
+    background: transparent;
+    border: 1px solid var(--border);
+    padding: 10px 13px;
+    color: var(--dark-pink);
+}
+
+/* =========================================
+   08. BRAND STORY
+========================================= */
+
+.brand-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.brand-story-image img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+}
+
+.brand-story-content h2 {
+    font-family: var(--heading);
+    font-size: 44px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.brand-story-content p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   09. INGREDIENTS
+========================================= */
+
+.ingredient-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.ingredient-card {
+    padding: 35px 25px;
+    background: white;
+    text-align: center;
+    border: 1px solid var(--border);
+    transition: .3s;
+}
+
+.ingredient-card:hover {
+    background: var(--light-pink);
+    transform: translateY(-5px);
+}
+
+.ingredient-card i {
+    font-size: 35px;
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+.ingredient-card h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.ingredient-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--gray);
+}
+
+/* =========================================
+   10. SKINCARE ROUTINE
+========================================= */
+
+.routine-section {
+    background: #f9e9ed;
+}
+
+.routine-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.routine-card {
+    background: white;
+    padding: 35px;
+}
+
+.routine-number {
+    font-family: var(--heading);
+    font-size: 45px;
+    color: var(--rose);
+}
+
+.routine-card h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.routine-card p {
+    color: var(--gray);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   11. NEWSLETTER
+========================================= */
+
+.newsletter {
+    background: #e8b7c4;
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+}
+
+.newsletter h2 {
+    font-family: var(--heading);
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    max-width: 460px;
+    margin: auto;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+    min-width: 0;
+}
+
+.newsletter-form button {
+    padding: 15px 22px;
+    background: var(--black);
+    color: white;
+    border: none;
+}
+
+/* =========================================
+   12. TESTIMONIALS
+========================================= */
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 30px;
+    box-shadow: var(--shadow);
+}
+
+.testimonial-stars {
+    color: #d6a24c;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 2;
+}
+
+.testimonial-card h4 {
+    font-family: var(--heading);
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* =========================================
+   13. FAQ
+========================================= */
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    margin-bottom: 12px;
+}
+
+.faq-question {
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--gray);
+}
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+footer {
+    background: #30252a;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-logo {
+    font-family: var(--heading);
+    font-size: 28px;
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    color: #c9bfc3;
+    font-size: 11px;
+    line-height: 2;
+}
+
+.footer-column h3 {
+    font-family: var(--heading);
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 13px;
+}
+
+.footer-column a {
+    font-size: 11px;
+    color: #c9bfc3;
+    transition: .3s;
+}
+
+.footer-column a:hover {
+    color: var(--pink);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #77646c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.copyright {
+    border-top: 1px solid #57464e;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 45px;
+    color: #b8aab0;
+    font-size: 10px;
+}
+
+/* =========================================
+   15. CART SIDEBAR
+========================================= */
+
+.cart-sidebar {
+    position: fixed;
+    right: -450px;
+    top: 0;
+    height: 100%;
+    width: 400px;
+    max-width: 100%;
+    background: white;
+    z-index: 2000;
+    padding: 25px;
+    box-shadow: -5px 0 30px rgba(0,0,0,.1);
+    transition: .4s;
+    overflow-y: auto;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+}
+
+.cart-header h3 {
+    font-family: var(--heading);
+    font-size: 25px;
+}
+
+.close-cart {
+    border: none;
+    background: none;
+    font-size: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    gap: 10px;
+}
+
+.cart-item h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    font-size: 11px;
+    color: var(--dark-pink);
+}
+
+.remove-item {
+    background: none;
+    border: none;
+    color: #b66b83;
+}
+
+.cart-total {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.checkout-btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* =========================================
+   16. PRODUCT MODAL
+========================================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 3000;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    max-width: 750px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.modal-info {
+    padding: 40px 25px;
+}
+
+.modal-info h2 {
+    font-family: var(--heading);
+    margin: 15px 0;
+}
+
+.modal-info p {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 2;
+}
+
+.close-modal {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background: white;
+    border: none;
+    font-size: 22px;
+    z-index: 2;
+}
+
+/* =========================================
+   17. WHATSAPP FLOATING BUTTON
+========================================= */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    z-index: 1500;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* =========================================
+   18. RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width: 1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+        font-size: 22px;
+        border: none;
+        background: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 540px;
+        background-position: 65% center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .brand-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .ingredient-grid,
+    .routine-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-content img {
+        height: 250px;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .container {
+        width: 93%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .category-grid {
+        gap: 12px;
+    }
+
+    .category-card {
+        height: 200px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 16px;
+    }
+
+    .product-description {
+        font-size: 10px;
+    }
+
+    .product-tools {
+        justify-content: center;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .feature-item {
+        justify-content: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    WELCOME TO SWICOSMETICS ✨ | YOUR SKINCARE DESTINATION
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+            SWICOSMETICS
+            <span>BEAUTY & SKINCARE</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#shop">SHOP</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#ingredients">INGREDIENTS</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <i class="fas fa-shopping-bag" id="openCart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-subtitle">
+                YOUR BEAUTY, YOUR CONFIDENCE
+            </div>
+
+            <h1>
+                Love Your Skin.
+                <span class="pink-text">Every Day.</span>
+            </h1>
+
+            <p>
+                Discover skincare essentials designed to help you
+                build a simple, thoughtful and consistent skincare
+                routine. Find your favourite serums at SWICOSMETICS.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#shop" class="btn">SHOP NOW</a>
+                <a href="#about" class="btn btn-outline">OUR STORY</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="container feature-grid">
+
+        <div class="feature-item">
+            <i class="fas fa-leaf"></i>
+            <div>
+                <h4>SKINCARE ESSENTIALS</h4>
+                <p>Thoughtfully selected products</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-heart"></i>
+            <div>
+                <h4>SELF CARE</h4>
+                <p>Make time for yourself</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-box"></i>
+            <div>
+                <h4>NEPAL ORDERS</h4>
+                <p>Contact us for delivery details</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-headset"></i>
+            <div>
+                <h4>PERSONAL SUPPORT</h4>
+                <p>We're here to help</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section-padding" id="categories">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Explore Our <span class="pink-text">Collections</span></h2>
+            <p>Everything you need for your skincare routine.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card" data-filter="serum">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Skincare serums">
+                <div class="category-overlay">
+                    <h3>Face Serums</h3>
+                </div>
+            </div>
+
+            <div class="category-card" data-filter="moisturizer">
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80" alt="Moisturizers">
+                <div class="category-overlay">
+                    <h3>Moisturizers</h3>
+                </div>
+            </div>
+
+            <div class="category-card" data-filter="sunscreen">
+                <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80" alt="Sunscreen">
+                <div class="category-overlay">
+                    <h3>Sunscreen</h3>
+                </div>
+            </div>
+
+            <div class="category-card" data-filter="cleanser">
+                <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Facial cleanser">
+                <div class="category-overlay">
+                    <h3>Face Cleansers</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section-padding product-section" id="shop">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Our <span class="pink-text">Best Sellers</span></h2>
+            <p>Find your skincare favourites.</p>
+        </div>
+
+        <div class="product-tools">
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="serum">SERUMS</button>
+                <button class="filter-btn" data-filter="moisturizer">MOISTURIZERS</button>
+                <button class="filter-btn" data-filter="sunscreen">SUNSCREEN</button>
+                <button class="filter-btn" data-filter="cleanser">CLEANSERS</button>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="productSearch" placeholder="Search skincare products...">
+                <i class="fas fa-search"></i>
+            </div>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <span class="product-tag">BEST SELLER</span>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80" alt="Niacinamide serum">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Niacinamide 10%</h3>
+                    <p class="product-description">
+                        Helps support the skin barrier and improve the appearance of uneven skin tone.
+                    </p>
+                    <div class="product-price">NPR 1,299</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Niacinamide 10%"
+                        data-price="1299">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Niacinamide 10%"
+                        data-price="1299"
+                        data-description="A niacinamide serum designed to support the skin barrier and improve the appearance of uneven skin tone. Introduce gradually and patch test."
+                        data-image="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <span class="product-tag">POPULAR</span>
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Hyaluronic acid">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Hyaluronic Acid</h3>
+                    <p class="product-description">
+                        A hydrating ingredient that helps skin retain moisture.
+                    </p>
+                    <div class="product-price">NPR 1,450</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Hyaluronic Acid"
+                        data-price="1450">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Hyaluronic Acid"
+                        data-price="1450"
+                        data-description="A hydrating serum featuring hyaluronic acid. Suitable for adding hydration to a skincare routine."
+                        data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <span class="product-tag">SKINCARE</span>
+                    <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80" alt="Salicylic acid serum">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Salicylic Acid 2%</h3>
+                    <p class="product-description">
+                        Helps unclog pores and improve the appearance of blemishes.
+                    </p>
+                    <div class="product-price">NPR 1,550</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Salicylic Acid 2%"
+                        data-price="1550">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Salicylic Acid 2%"
+                        data-price="1550"
+                        data-description="A salicylic acid exfoliating serum intended for appropriate adult skincare routines. It may irritate sensitive skin. Patch test and follow the product instructions."
+                        data-image="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <span class="product-tag">PREMIUM</span>
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80" alt="Retinol serum">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Retinol Serum</h3>
+                    <p class="product-description">
+                        A vitamin A skincare ingredient used in some adult skincare routines.
+                    </p>
+                    <div class="product-price">NPR 1,899</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Retinol Serum"
+                        data-price="1899">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Retinol Serum"
+                        data-price="1899"
+                        data-description="Retinol is a vitamin A derivative. It can irritate skin and is generally not recommended for teenagers using cosmetic skincare without professional guidance. Avoid during pregnancy."
+                        data-image="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 5 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80" alt="Vitamin C serum">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Vitamin C Serum</h3>
+                    <p class="product-description">
+                        An antioxidant ingredient that helps improve the appearance of dull skin.
+                    </p>
+                    <div class="product-price">NPR 1,650</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Vitamin C Serum"
+                        data-price="1650">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Vitamin C Serum"
+                        data-price="1650"
+                        data-description="Vitamin C is an antioxidant ingredient used in skincare to help improve the appearance of uneven skin tone."
+                        data-image="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 6 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=80" alt="Azelaic acid">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Azelaic Acid</h3>
+                    <p class="product-description">
+                        Helps improve the appearance of uneven skin tone and blemishes.
+                    </p>
+                    <div class="product-price">NPR 1,750</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Azelaic Acid"
+                        data-price="1750">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Azelaic Acid"
+                        data-price="1750"
+                        data-description="Azelaic acid is an ingredient used in skincare routines to address uneven skin tone and blemishes. Check product instructions and patch test."
+                        data-image="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 7 -->
+            <div class="product-card" data-category="moisturizer">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80" alt="Moisturizing cream">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">MOISTURIZER</span>
+                    <h3>Daily Moisturizer</h3>
+                    <p class="product-description">
+                        A daily moisturizing cream for skin hydration.
+                    </p>
+                    <div class="product-price">NPR 1,250</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Daily Moisturizer"
+                        data-price="1250">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Daily Moisturizer"
+                        data-price="1250"
+                        data-description="A daily moisturizing cream designed to support skin hydration."
+                        data-image="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 8 -->
+            <div class="product-card" data-category="sunscreen">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80" alt="Sunscreen">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">SUN PROTECTION</span>
+                    <h3>SPF 50 Sunscreen</h3>
+                    <p class="product-description">
+                        Broad-spectrum sun protection for everyday use.
+                    </p>
+                    <div class="product-price">NPR 1,450</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="SPF 50 Sunscreen"
+                        data-price="1450">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="SPF 50 Sunscreen"
+                        data-price="1450"
+                        data-description="Choose a broad-spectrum SPF 30 or higher sunscreen and reapply according to its instructions."
+                        data-image="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 9 -->
+            <div class="product-card" data-category="cleanser">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Gentle cleanser">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">CLEANSER</span>
+                    <h3>Gentle Face Wash</h3>
+                    <p class="product-description">
+                        A gentle daily cleanser to remove dirt and excess oil.
+                    </p>
+                    <div class="product-price">NPR 850</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Gentle Face Wash"
+                        data-price="850">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Gentle Face Wash"
+                        data-price="850"
+                        data-description="A gentle facial cleanser for everyday cleansing."
+                        data-image="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 10 -->
+            <div class="product-card" data-category="moisturizer">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80" alt="Gel moisturizer">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">MOISTURIZER</span>
+                    <h3>Hydrating Gel Cream</h3>
+                    <p class="product-description">
+                        A lightweight gel moisturizer for daily hydration.
+                    </p>
+                    <div class="product-price">NPR 1,350</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Hydrating Gel Cream"
+                        data-price="1350">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Hydrating Gel Cream"
+                        data-price="1350"
+                        data-description="A lightweight moisturizer intended to help maintain skin hydration."
+                        data-image="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 11 -->
+            <div class="product-card" data-category="serum">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Peptide serum">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">FACE SERUM</span>
+                    <h3>Peptide Serum</h3>
+                    <p class="product-description">
+                        A skincare serum featuring peptide ingredients.
+                    </p>
+                    <div class="product-price">NPR 1,850</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Peptide Serum"
+                        data-price="1850">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Peptide Serum"
+                        data-price="1850"
+                        data-description="A peptide-based skincare serum. Check the ingredient list and product directions before use."
+                        data-image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 12 -->
+            <div class="product-card" data-category="cleanser">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80" alt="Cleansing balm">
+                </div>
+
+                <div class="product-info">
+                    <span class="product-category">CLEANSER</span>
+                    <h3>Soft Cleansing Balm</h3>
+                    <p class="product-description">
+                        A cleansing balm designed to remove makeup and sunscreen.
+                    </p>
+                    <div class="product-price">NPR 1,200</div>
+
+                    <div class="product-actions">
+                        <button class="add-cart"
+                        data-name="Soft Cleansing Balm"
+                        data-price="1200">ADD TO BAG</button>
+
+                        <button class="view-product"
+                        data-name="Soft Cleansing Balm"
+                        data-price="1200"
+                        data-description="A cleansing balm for removing makeup and sunscreen as part of an evening cleansing routine."
+                        data-image="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=80">
+                        <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BRAND STORY -->
+<section class="section-padding" id="about">
+
+    <div class="container brand-story">
+
+        <div class="brand-story-image">
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85" alt="SWICOSMETICS skincare collection">
+        </div>
+
+        <div class="brand-story-content">
+
+            <div class="hero-subtitle">
+                THE SWICOSMETICS EXPERIENCE
+            </div>
+
+            <h2>
+                Beauty begins with
+                <span class="pink-text">self care.</span>
+            </h2>
+
+            <p>
+                Welcome to SWICOSMETICS, a beauty and skincare
+                destination created for people who appreciate
+                skincare, self-care and simple beauty rituals.
+            </p>
+
+            <p>
+                We believe skincare should be simple, enjoyable
+                and based on understanding your skin's needs.
+                Explore our collection of skincare essentials
+                and discover products that fit your routine.
+            </p>
+
+            <a href="#shop" class="btn">DISCOVER PRODUCTS</a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="section-padding" id="ingredients">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Know Your <span class="pink-text">Ingredients</span></h2>
+            <p>Learn about the ingredients in your skincare products.</p>
+        </div>
+
+        <div class="ingredient-grid">
+
+            <div class="ingredient-card">
+                <i class="fas fa-droplet"></i>
+                <h3>Niacinamide</h3>
+                <p>
+                    A form of vitamin B3 that supports the skin barrier
+                    and helps improve the appearance of uneven skin tone.
+                </p>
+            </div>
+
+            <div class="ingredient-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Hyaluronic Acid</h3>
+                <p>
+                    A humectant that attracts and helps retain moisture
+                    in the skin.
+                </p>
+            </div>
+
+            <div class="ingredient-card">
+                <i class="fas fa-sun"></i>
+                <h3>Vitamin C</h3>
+                <p>
+                    An antioxidant ingredient used to help improve
+                    the appearance of dullness and uneven tone.
+                </p>
+            </div>
+
+            <div class="ingredient-card">
+                <i class="fas fa-spa"></i>
+                <h3>Salicylic Acid</h3>
+                <p>
+                    A beta hydroxy acid that exfoliates inside pores
+                    and may help with blemishes.
+                </p>
+            </div>
+
+            <div class="ingredient-card">
+                <i class="fas fa-flask"></i>
+                <h3>Retinol</h3>
+                <p>
+                    A vitamin A derivative used in some adult skincare
+                    products. It can cause irritation and is not
+                    recommended for teenagers without professional guidance.
+                </p>
+            </div>
+
+            <div class="ingredient-card">
+                <i class="fas fa-heart"></i>
+                <h3>Azelaic Acid</h3>
+                <p>
+                    An ingredient used to help improve the appearance
+                    of uneven skin tone and blemishes.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ROUTINE -->
+<section class="section-padding routine-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Your Daily <span class="pink-text">Skincare Routine</span></h2>
+            <p>Keep your skincare routine simple and consistent.</p>
+        </div>
+
+        <div class="routine-grid">
+
+            <div class="routine-card">
+                <div class="routine-number">01</div>
+                <h3>Cleanse</h3>
+                <p>
+                    Start with a gentle cleanser to remove dirt,
+                    sweat and excess oil from your skin.
+                </p>
+            </div>
+
+            <div class="routine-card">
+                <div class="routine-number">02</div>
+                <h3>Moisturize</h3>
+                <p>
+                    Apply a suitable moisturizer to help maintain
+                    hydration and support your skin barrier.
+                </p>
+            </div>
+
+            <div class="routine-card">
+                <div class="routine-number">03</div>
+                <h3>Protect</h3>
+                <p>
+                    Finish your morning routine with broad-spectrum
+                    SPF 30 or higher sunscreen.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Customer <span class="pink-text">Love</span></h2>
+            <p>Real customer feedback will appear here.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>
+                    Your genuine customer reviews can be displayed here
+                    once you start receiving orders.
+                </p>
+                <h4>Customer Review</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>
+                    Share your real customer experiences and feedback
+                    with visitors to your store.
+                </p>
+                <h4>Customer Review</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>
+                    Add verified reviews from customers who have
+                    purchased your products.
+                </p>
+                <h4>Customer Review</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-padding" style="background:#fff5f7;">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Frequently Asked <span class="pink-text">Questions</span></h2>
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I place an order?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    Add your favourite products to your shopping bag
+                    and select the checkout option. You will be directed
+                    to WhatsApp to confirm your order.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Are the prices in Nepalese Rupees?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. All displayed product prices are in NPR.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How do I know which product is suitable for me?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    Read the ingredient information and product directions.
+                    For persistent skin concerns or prescription ingredients,
+                    consult a qualified dermatologist.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I make a payment?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    Contact SWICOSMETICS through WhatsApp at
+                    9767608550 to confirm the available payment method
+                    and receive verified payment instructions.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do you offer delivery?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    Contact us to confirm delivery availability,
+                    delivery charges and estimated delivery times.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <h2>Stay Beautiful With SWI</h2>
+
+    <p>
+        Subscribe for skincare updates, new arrivals and beauty inspiration.
+    </p>
+
+    <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">SUBSCRIBE</button>
+    </form>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section-padding" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Contact <span class="pink-text">SWICOSMETICS</span></h2>
+            <p>Questions about products, orders or payments? Get in touch.</p>
+        </div>
+
+        <div style="text-align:center;">
+
+            <div style="font-size:45px;color:#b66b83;margin-bottom:20px;">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+
+            <h2 style="font-family:var(--heading);margin-bottom:15px;">
+                Let's Connect!
+            </h2>
+
+            <p style="color:var(--gray);font-size:13px;line-height:2;margin-bottom:25px;">
+                For orders, payment information and product enquiries,
+                contact us directly.
+            </p>
+
+            <h3 style="margin-bottom:25px;color:var(--dark-pink);">
+                +977 9767608550
+            </h3>
+
+            <a href="https://wa.me/9779767608550?text=Hello%20SWICOSMETICS%2C%20I%20would%20like%20to%20know%20about%20your%20products%20and%20payment%20options."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                <i class="fab fa-whatsapp"></i>
+                CONTACT & PAYMENT ENQUIRY
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <div class="footer-logo">
+                    SWICOSMETICS
+                </div>
+
+                <p>
+                    Your destination for skincare, beauty essentials
+                    and everyday self-care.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/9779767608550" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop Products</a></li>
+                    <li><a href="#categories">Collections</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <ul>
+                    <li><a href="#shop">Face Serums</a></li>
+                    <li><a href="#shop">Moisturizers</a></li>
+                    <li><a href="#shop">Sunscreen</a></li>
+                    <li><a href="#shop">Cleansers</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Customer Care</h3>
+
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#contact">Payment Enquiries</a></li>
+                    <li><a href="#contact">Order Support</a></li>
+                    <li><a href="#contact">Delivery Information</a></li>
+                </ul>
+
+                <p style="margin-top:15px;">
+                    WhatsApp: +977 9767608550
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 SWICOSMETICS. All Rights Reserved.
+            <br><br>
+            Created with love by Swikriti ❤️
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+        <h3>Your Shopping Bag</h3>
+        <button class="close-cart" id="closeCart">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">NPR 0</span>
+    </div>
+
+    <button class="btn checkout-btn" id="checkoutBtn">
+        ORDER VIA WHATSAPP
+    </button>
+
+    <p style="font-size:10px;color:#777;margin-top:12px;line-height:1.7;">
+        Your order will be sent to WhatsApp for confirmation.
+        Payment is not processed by this website.
+    </p>
+
+</div>
+
+<!-- PRODUCT MODAL -->
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <img src="" id="modalImage" alt="Product image">
+
+        <div class="modal-info">
+
+            <span class="product-category">SWICOSMETICS COLLECTION</span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="product-price" id="modalPrice"></div>
+
+            <button class="btn" id="modalAddCart" style="margin-top:25px;">
+                ADD TO BAG
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/9779767608550"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-float"
+   aria-label="Chat with SWICOSMETICS on WhatsApp">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+<!-- =========================================
+     JAVASCRIPT AND JQUERY
+========================================= -->
+
+<script>
+
+/* =========================================
+   01. INITIALIZATION
+========================================= */
+
+$(document).ready(function() {
+
+    console.log("SWICOSMETICS website initialized!");
+
+    let cart = [];
+
+    /* =====================================
+       02. MOBILE NAVIGATION
+    ===================================== */
+
+    $("#menuToggle").click(function() {
+
+        $(".nav-links").toggleClass("active");
+
+    });
+
+    $(".nav-links a").click(function() {
+
+        $(".nav-links").removeClass("active");
+
+    });
+
+    /* =====================================
+       03. SHOPPING CART OPEN
+    ===================================== */
+
+    $("#openCart").click(function() {
+
+        $("#cartSidebar").addClass("active");
+
+    });
+
+    $("#closeCart").click(function() {
+
+        $("#cartSidebar").removeClass("active");
+
+    });
+
+    /* =====================================
+       04. ADD PRODUCT TO CART
+    ===================================== */
+
+    $(document).on("click", ".add-cart", function() {
+
+        let name = $(this).data("name");
+
+        let price = Number($(this).data("price"));
+
+        let existing = cart.find(item => item.name === name);
+
+        if(existing) {
+
+            existing.quantity++;
+
+        } else {
+
+            cart.push({
+
+                name: name,
+
+                price: price,
+
+                quantity: 1
+
+            });
+
+        }
+
+        updateCart();
+
+        $(this).text("ADDED ✓");
+
+        let button = $(this);
+
+        setTimeout(function() {
+
+            button.text("ADD TO BAG");
+
+        }, 1200);
+
+    });
+
+    /* =====================================
+       05. UPDATE CART
+    ===================================== */
+
+    function updateCart() {
+
+        let html = "";
+
+        let total = 0;
+
+        let count = 0;
+
+        cart.forEach(function(item, index) {
+
+            let subtotal = item.price * item.quantity;
+
+            total += subtotal;
+
+            count += item.quantity;
+
+            html += `
+
+                <div class="cart-item">
+
+                    <div>
+
+                        <h4>${escapeHtml(item.name)}</h4>
+
+                        <p>
+                            NPR ${item.price.toLocaleString("en-IN")}
+                            × ${item.quantity}
+                        </p>
+
+                    </div>
+
+                    <button class="remove-item" data-index="${index}">
+
+                        <i class="fas fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+            `;
+
+        });
+
+        if(cart.length === 0) {
+
+            html = `
+
+                <div style="text-align:center;padding:50px 10px;">
+
+                    <i class="fas fa-shopping-bag"
+                    style="font-size:40px;color:#e8b7c4;"></i>
+
+                    <h3 style="margin-top:15px;font-family:var(--heading);">
+                        Your bag is empty
+                    </h3>
+
+                    <p style="font-size:12px;color:#777;margin-top:10px;">
+                        Discover your favourite skincare products.
+                    </p>
+
+                </div>
+
+            `;
+
+        }
+
+        $("#cartItems").html(html);
+
+        $("#cartTotal").text("NPR " + total.toLocaleString("en-IN"));
+
+        $("#cartCount").text(count);
+
+    }
+
+    /* =====================================
+       06. ESCAPE HTML
+    ===================================== */
+
+    function escapeHtml(value) {
+
+        return String(value).replace(/[&<>"']/g, function(char) {
+
+            const entities = {
+
+                "&": "&amp;",
+
+                "<": "&lt;",
+
+                ">": "&gt;",
+
+                '"': "&quot;",
+
+                "'": "&#039;"
+
+            };
+
+            return entities[char];
+
+        });
+
+    }
+
+    /* =====================================
+       07. REMOVE CART ITEM
+    ===================================== */
+
+    $(document).on("click", ".remove-item", function() {
+
+        let index = Number($(this).data("index"));
+
+        cart.splice(index, 1);
+
+        updateCart();
+
+    });
+
+    /* =====================================
+       08. WHATSAPP CHECKOUT
+    ===================================== */
+
+    $("#checkoutBtn").click(function() {
+
+        if(cart.length === 0) {
+
+            alert("Your shopping bag is empty!");
+
+            return;
+
+        }
+
+        let message = "Hello SWICOSMETICS! I would like to place an order.%0A%0A";
+
+        let total = 0;
+
+        cart.forEach(function(item) {
+
+            let subtotal = item.price * item.quantity;
+
+            total += subtotal;
+
+            message += encodeURIComponent(item.name) +
+
+            " x " + item.quantity +
+
+            " = NPR " + subtotal + "%0A";
+
+        });
+
+        message += "%0A";
+
+        message += "Total: NPR " + total;
+
+        message += "%0A%0APlease confirm availability, delivery charges and payment details.";
+
+        let whatsappURL = "https://wa.me/9779767608550?text=" + message;
+
+        window.open(whatsappURL, "_blank");
+
+    });
+
+    /* =====================================
+       09. PRODUCT FILTER
+    ===================================== */
+
+    $(".filter-btn").click(function() {
+
+        $(".filter-btn").removeClass("active");
+
+        $(this).addClass("active");
+
+        let filter = $(this).data("filter");
+
+        if(filter === "all") {
+
+            $(".product-card").show();
+
+        } else {
+
+            $(".product-card").hide();
+
+            $('.product-card[data-category="' + filter + '"]').show();
+
+        }
+
+    });
+
+    /* =====================================
+       10. CATEGORY CLICK FILTER
+    ===================================== */
+
+    $(".category-card").click(function() {
+
+        let category = $(this).data("filter");
+
+        $(".filter-btn").removeClass("active");
+
+        $('.filter-btn[data-filter="' + category + '"]').addClass("active");
+
+        $(".product-card").hide();
+
+        $('.product-card[data-category="' + category + '"]').show();
+
+        $("html,body").animate({
+
+            scrollTop: $("#shop").offset().top - 80
+
+        }, 600);
+
+    });
+
+    /* =====================================
+       11. PRODUCT SEARCH
+    ===================================== */
+
+    $("#productSearch").on("keyup", function() {
+
+        let search = $(this).val().toLowerCase();
+
+        $(".product-card").each(function() {
+
+            let product = $(this).text().toLowerCase();
+
+            if(product.includes(search)) {
+
+                $(this).show();
+
+            } else {
+
+                $(this).hide();
+
+            }
+
+        });
+
+        $(".filter-btn").removeClass("active");
+
+    });
+
+    /* =====================================
+       12. PRODUCT DETAILS MODAL
+    ===================================== */
+
+    $(document).on("click", ".view-product", function() {
+
+        let name = $(this).data("name");
+
+        let price = $(this).data("price");
+
+        let description = $(this).data("description");
+
+        let image = $(this).data("image");
+
+        $("#modalTitle").text(name);
+
+        $("#modalPrice").text("NPR " + price.toLocaleString("en-IN"));
+
+        $("#modalDescription").text(description);
+
+        $("#modalImage").attr("src", image);
+
+        $("#modalAddCart").data("name", name);
+
+        $("#modalAddCart").data("price", price);
+
+        $("#productModal").addClass("active");
+
+    });
+
+    /* =====================================
+       13. MODAL ADD TO CART
+    ===================================== */
+
+    $("#modalAddCart").click(function() {
+
+        let name = $(this).data("name");
+
+        let price = Number($(this).data("price"));
+
+        let existing = cart.find(item => item.name === name);
+
+        if(existing) {
+
+            existing.quantity++;
+
+        } else {
+
+            cart.push({
+
+                name: name,
+
+                price: price,
+
+                quantity: 1
+
+            });
+
+        }
+
+        updateCart();
+
+        $("#productModal").removeClass("active");
+
+        $("#cartSidebar").addClass("active");
+
+    });
+
+    /* =====================================
+       14. CLOSE MODAL
+    ===================================== */
+
+    $("#closeModal").click(function() {
+
+        $("#productModal").removeClass("active");
+
+    });
+
+    $("#productModal").click(function(event) {
+
+        if(event.target === this) {
+
+            $(this).removeClass("active");
+
+        }
+
+    });
+
+    /* =====================================
+       15. FAQ ACCORDION
+    ===================================== */
+
+    $(".faq-question").click(function() {
+
+        let answer = $(this).next(".faq-answer");
+
+        $(".faq-answer").not(answer).slideUp();
+
+        $(".faq-question i").removeClass("fa-minus").addClass("fa-plus");
+
+        answer.slideToggle();
+
+        let icon = $(this).find("i");
+
+        if(answer.is(":visible")) {
+
+            icon.removeClass("fa-plus").addClass("fa-minus");
+
+        } else {
+
+            icon.removeClass("fa-minus").addClass("fa-plus");
+
+        }
+
+    });
+
+    /* =====================================
+       16. NEWSLETTER FORM
+    ===================================== */
+
+    $("#newsletterForm").submit(function(event) {
+
+        event.preventDefault();
+
+        let email = $(this).find("input").val();
+
+        alert(
+
+            "Thank you for your interest in SWICOSMETICS! " +
+
+            "Newsletter subscriptions will be available once the email service is connected."
+
+        );
+
+        $(this).find("input").val("");
+
+    });
+
+    /* =====================================
+       17. CLOSE CART ON ESCAPE
+    ===================================== */
+
+    $(document).keydown(function(event) {
+
+        if(event.key === "Escape") {
+
+            $("#cartSidebar").removeClass("active");
+
+            $("#productModal").removeClass("active");
+
+        }
+
+    });
+
+    /* =====================================
+       18. INITIAL CART
+    ===================================== */
+
+    updateCart();
+
+    /* =====================================
+       19. SMOOTH SCROLL
+    ===================================== */
+
+    $('a[href^="#"]').click(function(event) {
+
+        let target = $(this).attr("href");
+
+        if(target.length > 1 && $(target).length) {
+
+            event.preventDefault();
+
+            $("html, body").animate({
+
+                scrollTop: $(target).offset().top - 80
+
+            }, 700);
+
+        }
+
+    });
+
+    /* =====================================
+       20. IMAGE ERROR HANDLING
+    ===================================== */
+
+    $("img").on("error", function() {
+
+        $(this).attr(
+
+            "src",
+
+            "https://placehold.co/600x600/fff0f3/b66b83?text=SWICOSMETICS"
+
+        );
+
+    });
+
+    /* =====================================
+       21. CONSOLE BRAND MESSAGE
+    ===================================== */
+
+    console.log("%c SWICOSMETICS ", "background:#b66b83;color:white;font-size:20px;padding:10px;");
+
+    console.log("Created by Swikriti.");
+
+});
+
+/* =========================================
+   END OF SWICOSMETICS WEBSITE
+========================================= */
+
+</script>
+
+</body>
+</html>
